@@ -1,0 +1,113 @@
+.notificaciones-container {
+    min-height: 100vh;
+    background-color: #d1e7d8;
+    font-family: Arial, sans-serif;
+    color: #326b4b;
+}
+
+.notificaciones-header {
+    background-color: #326b4b;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.notificaciones-header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.notificaciones-header button {
+    background-color: white;
+    color: #326b4b;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.notificaciones-content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.notificaciones-content h2 {
+    text-align: center;
+    color: #326b4b;
+    font-size: 28px;
+}
+
+.notificaciones-content > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.notificacion-card {
+    background-color: white;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.notificacion-card.no-leida {
+    border-left: 6px solid #326b4b;
+}
+
+.notificacion-card.leida {
+    background-color: #eef5ef;
+}
+
+.notificacion-info h3 {
+    color: #326b4b;
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.notificacion-info small {
+    color: #53665a;
+}
+
+.notificacion-card button {
+    background-color: #326b4b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.notificacion-card button:hover {
+    background-color: #245139;
+}
+
+.estado-leida {
+    color: #326b4b;
+    font-weight: bold;
+}
+
+.notificaciones-mensaje {
+    color: #326b4b;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .notificacion-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .notificaciones-header h1 {
+        font-size: 23px;
+    }
+}

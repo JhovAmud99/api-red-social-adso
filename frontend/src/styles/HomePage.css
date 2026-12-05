@@ -114,3 +114,115 @@
 .home-message {
     text-align: center;
 }
+
+
+/* Acciones de las publicaciones */
+
+.publication-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #d1e7d7;
+}
+
+.publication-actions button,
+.comment-form button {
+    background-color: #36734f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.publication-actions button:hover,
+.comment-form button:hover {
+    background-color: #28583c;
+}
+
+.publication-actions .delete-button {
+    background-color: #c0392b;
+}
+
+.publication-actions .delete-button:hover {
+    background-color: #962d22;
+}
+
+/* Edición de publicaciones */
+
+.edit-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #a8cbb2;
+    border-radius: 8px;
+    background-color: white;
+    color: #222;
+    font-size: 16px;
+    resize: vertical;
+}
+
+/* Sección de comentarios */
+
+.comments-section {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f1f8f3;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.comments-section h4 {
+    color: #36734f;
+    margin: 0 0 15px;
+}
+
+.comment-card {
+    background-color: white;
+    border: 1px solid #d1e7d7;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.comment-card strong {
+    color: #36734f;
+}
+
+.comment-card p {
+    color: #333;
+    margin: 8px 0 0;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.comment-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.comment-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #a8cbb2;
+    border-radius: 8px;
+    background-color: white;
+    color: #222;
+}
+
+@media (max-width: 600px) {
+    .publication-actions button {
+        flex: 1 1 40%;
+    }
+
+    .comment-form {
+        flex-direction: column;
+    }
+}

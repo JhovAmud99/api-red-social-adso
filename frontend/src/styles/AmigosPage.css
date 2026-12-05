@@ -1,0 +1,85 @@
+
+.amigos-container {
+    min-height: 100vh;
+    background-color: #d1e8d8;
+    color: #356e4d;
+    padding-bottom: 40px;
+}
+
+.amigos-header {
+    background-color: #356e4d;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.amigos-header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.amigos-seccion {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+.amigo-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.amigo-card h3 {
+    margin: 0;
+}
+
+.amigos-container button {
+    background-color: #356e4d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.amigos-container button:hover {
+    background-color: #28563c;
+}
+
+.amigos-header button {
+    background-color: white;
+    color: #356e4d;
+}
+
+.amigos-header button:hover {
+    background-color: #e8f5e9;
+}
+
+.amigos-mensaje {
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.amigos-seccion h2 {
+    color: #356e4d;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.amigo-card span {
+    color: #356e4d;
+    font-weight: bold;
+}
